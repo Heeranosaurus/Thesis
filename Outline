@@ -1,0 +1,229 @@
+FINAL THESIS OUTLINE
+Investigating the Role of PSMA PET in Predicting and Assessing Treatment Response in Prostate Cancer: A Literature Review
+
+Chapter 1. Introduction (~15 pages)
+1.1 Global Epidemiology and Burden of Prostate Cancer (~2 pages)
+
+1.1.1 Incidence, mortality, and regional disparities
+1.1.2 Temporal trends and public health relevance
+Critical Appraisal: Regional variation in cancer registry coverage and data quality
+1.2 Historical Development of Treatment Response Assessment (~3 pages)
+
+1.2.1 Evolution of conventional imaging: bone scan, CT, and FDG PET
+1.2.2 From WHO criteria to RECIST 1.1 and PCWG criteria
+1.2.3 Shortcomings in metastatic prostate cancer: sclerotic lesions and PSA-imaging discordance
+Critical Appraisal: Persistence of RECIST and the gap in prostate-specific response criteria
+1.3 PSMA PET: Biological Rationale and Clinical Emergence (~4 pages)
+
+1.3.1 Biology of PSMA expression and targeting mechanisms
+1.3.2 Radioligand types and technical aspects of PSMA PET/CT (68Ga-PSMA-11, 18F-DCFPyL, 18F-PSMA-1007)
+1.3.3 Regulatory approvals and impact on staging and restaging
+1.3.4 Rationale for PSMA PET-based response assessment
+Critical Appraisal: Ligand-specific differences in non-specific uptake and false-positive rates
+1.4 Limitations of Existing Monitoring Paradigms (~3 pages)
+
+1.4.1 PSA- and CT-based monitoring: capabilities and failure modes
+1.4.2 Gaps in predicting and monitoring systemic therapy response
+1.4.3 The case for PSMA PET: predicting versus assessing response
+Critical Appraisal: Why PSA, RECIST, and PCWG3 are insufficient alone
+1.5 Rationale, Objectives, and Research Questions (~3 pages)
+
+1.5.1 PCWG4 recommendations and the concept of PET-defined disease
+1.5.2 Five research questions:
+RQ1. Which PSMA PET metrics are useful for predicting treatment response? [baseline]
+RQ2. Which metrics or criteria are useful for assessing treatment response? [on-treatment]
+RQ3. Are standardised frameworks (RECIP, PPP, PROMISE) suitable as trial endpoints?
+RQ4. How do PSMA PET response and prediction patterns differ by treatment class?
+RQ5. What is the quality of existing evidence and what are the barriers to clinical translation?
+1.5.3 Conceptual framework and thesis structure
+Chapter 2. Methods (~6 pages)
+2.1 Review Design and Scope (~1 page)
+
+2.1.1 Structured narrative review: rationale and approach
+2.1.2 Adherence to PRISMA 2020 reporting principles where applicable
+2.2 Search Strategy (~1.5 pages)
+
+2.2.1 Databases searched and time frame (PubMed, Embase, Scopus, Web of Science; January 2010 to [search date])
+2.2.2 Key search terms and Boolean combinations
+2.2.3 Study selection process and PRISMA-informed flow diagram
+2.3 Eligibility Criteria (~1 page)
+
+2.3.1 Inclusion criteria
+2.3.2 Exclusion criteria
+2.3.3 Language and publication type restrictions
+2.4 Data Handling (~1.5 pages)
+
+2.4.1 Data extraction items (clinical, imaging, and outcome variables)
+2.4.2 Handling of overlapping cohorts
+2.4.3 Methodological quality appraisal: narrative approach using five prespecified criteria (study design, sample size, comparator availability, metric consistency, follow-up duration)
+2.5 Evidence Synthesis Approach (~1 page)
+
+2.5.1 Rationale for narrative synthesis: heterogeneity precluding meta-analysis
+2.5.2 Organising principles: metric, framework, then therapy
+2.5.3 Integration of Critical Appraisal sections across chapters
+Chapter 3. Quantitative PSMA PET Metrics (~16 pages)
+3.1 SUV-Based Parameters (~3 pages)
+
+3.1.1 Definitions: SUVmax, SUVmean, SUVpeak
+3.1.2 Baseline SUV as a predictive biomarker [Predicting]
+3.1.3 On-treatment SUV changes for response monitoring [Assessing]
+3.1.4 Methodological and technical limitations
+Critical Appraisal: Limitations of SUV in isolation; poor comparability across treatments and institutions
+3.2 Volumetric Indices (~4 pages)
+
+3.2.1 Definitions and segmentation: PSMA-TV, TL-PSMA, PSMATV50; 45% isocontour method
+3.2.2 Baseline volumetric indices as outcome predictors [Predicting]
+3.2.3 Post-treatment volumetric changes and survival correlation [Assessing]
+3.2.4 Reproducibility and clinical feasibility
+Critical Appraisal: Segmentation heterogeneity and software dependency
+3.3 Change Metrics and Response Thresholds (~3 pages)
+
+3.3.1 Percentage changes in SUV and volumetric metrics
+3.3.2 Progression cut-off comparisons: ±20%, ±30%, ±40%
+3.3.3 Lesion-level versus patient-level progression definitions
+Critical Appraisal: Arbitrariness of thresholds and absence of data-driven validation
+3.4 Technical Variability and Harmonisation (~3 pages)
+
+3.4.1 Scanner, protocol, and image reconstruction effects
+3.4.2 Ligand-specific background uptake differences
+3.4.3 Standardised acquisition and reporting: E-PSMA guidelines
+3.4.4 Implications for multicentre trials and routine practice
+Critical Appraisal: Practical limits of cross-institutional comparability
+3.5 AI-Assisted Quantification (~3 pages)
+
+3.5.1 Deep learning approaches to PSMA lesion segmentation
+3.5.2 Agreement between manual and AI-based RECIP evaluation
+3.5.3 Clinical scalability and external validation gaps
+Critical Appraisal: Training data bias and absence of independent validation
+Chapter 4. Standardised PSMA PET Response Frameworks (~15 pages)
+4.1 PCWG4: PET-Specific Trial Endpoints (~2 pages)
+
+4.1.1 Evolution from PCWG3 to PCWG4
+4.1.2 Integration of PET-defined disease into trial design
+Critical Appraisal: Incomplete prospective validation
+4.2 RECIP 1.0 (~4 pages)
+
+4.2.1 Concept, development, and response/progression category definitions
+4.2.2 Prognostic performance and validation studies (Gafita 2022, 2024; Mourato 2025)
+4.2.3 Manual versus AI-based implementation
+Critical Appraisal: Bias towards mCRPC and 177Lu contexts; limited generalisability
+4.3 PSMA PET Progression Criteria (PPP) (~3 pages)
+
+4.3.1 Original PPP definitions and lesion constellations
+4.3.2 Refined criteria: modified PPP (Michalski 2021) and rPPP (Kendrick 2023)
+4.3.3 Strengths and evidence gaps
+Critical Appraisal: Insufficient empirical basis for threshold selection
+4.4 PROMISE v2 and miTNM (~2 pages)
+
+4.4.1 miTNM staging and structured reporting framework
+4.4.2 Integration of response modules with RECIP and PPP
+Critical Appraisal: Limited real-world adoption and validation evidence
+4.5 Comparative Analysis of Frameworks (~4 pages)
+
+4.5.1 Conceptual differences: lesion- versus patient-level; progression versus response
+4.5.2 Head-to-head comparison in the same cohorts (RECIST 1.1, aPCWG3, aPERCIST, PPP, RECIP 1.0)
+4.5.3 Agreement, discordance, and OS prognostic performance
+4.5.4 Alignment with regulatory and trial endpoints
+Critical Appraisal: Context-dependence of framework superiority — direct answer to RQ3
+Chapter 5. PSMA PET for Therapeutic Response Assessment (~23 pages)
+All sections follow the Predicting (baseline) then Assessing (on-treatment) structure — addressing RQ1 and RQ2.
+
+5.1 Androgen Receptor Pathway Inhibitors (ARPI) (~5 pages)
+
+5.1.1 Baseline PSMA PET as a predictive biomarker [Predicting]
+5.1.2 On-treatment response patterns and PSMA flare/upregulation [Assessing] (Hope 2017; van der Gaag 2025; Malaspina 2022)
+5.1.3 Optimal imaging time point: 3-month PSMA PET utility (Shagera 2023)
+5.1.4 Prognostic correlation with OS and PFS
+Critical Appraisal: Inconsistency of flare phenomenon; limitations of small single-centre studies
+5.2 Cytotoxic Chemotherapy (Taxane-Based) (~3 pages)
+
+5.2.1 Baseline PSMA PET predictors of chemotherapy outcome [Predicting]
+5.2.2 On-treatment response patterns versus RECIST and PSA [Assessing] (Shagera 2021; Lunger 2022)
+5.2.3 Prognostic value of volumetric and SUV metrics
+Critical Appraisal: Absence of comparator arms; small cohort sizes
+5.3 177Lu-PSMA Radioligand Therapy (~6 pages)
+
+5.3.1 Evidence base: VISION, TheraP, and ENZA-p trials (Sartor 2021; Hofman 2021, 2024)
+5.3.2 Baseline PSMA PET predictors of RLT benefit [Predicting] (SUVmean, tumour-to-kidney ratio)
+5.3.3 On-treatment RECIP-based monitoring [Assessing] (interim PET at 12 weeks; Gafita 2024)
+5.3.4 SPECT/CT quantitation as a response biomarker: LuPIN trial
+Critical Appraisal: Influence of PET-based eligibility criteria; selection bias
+5.4 225Ac-PSMA Targeted Alpha Therapy (~4 pages)
+
+5.4.1 Dosing, dosimetry, and toxicity profile (xerostomia)
+5.4.2 Baseline predictors of response [Predicting] (Kratochwil 2017, 2018; Sathekge 2020)
+5.4.3 On-treatment PSA versus PSMA PET response markers [Assessing] (Sathekge 2022; WARMTH Act 2024; Sheikh 2025)
+Critical Appraisal: All studies retrospective; no comparator arms
+5.5 Emerging Theranostic Isotopes (~2 pages)
+
+5.5.1 67Cu-PSMA: SECuRE trial design and early efficacy signals
+5.5.2 Opportunities for PSMA-specific response frameworks in emerging agents
+Critical Appraisal: Immature peer-reviewed evidence base
+5.6 PSMA-FDG Discordance and Tumour Heterogeneity (~2 pages)
+
+5.6.1 PSMA-negative phenotype emergence during systemic therapy
+5.6.2 Mixed PSMA/FDG uptake patterns and their impact on response evaluation
+5.6.3 Clinical implications for treatment decisions
+Critical Appraisal: Systematic lack of paired FDG PET data in the literature
+Chapter 6. Correlation with Clinical Endpoints (~7 pages)
+6.1 Overall Survival (~2 pages)
+
+6.1.1 PSMA PET-based predictors of OS
+6.1.2 Incremental prognostic value beyond PSA and RECIST
+6.2 Progression-Free and PSA-Free Survival (~2 pages)
+
+6.2.1 Imaging versus biochemical progression
+6.2.2 RECIP and PPP in composite endpoints
+6.3 Patient-Centred Outcomes (~1 page)
+
+6.3.1 Imaging findings versus clinical benefit
+Critical Appraisal: Systematic absence of QoL data in PSMA PET studies
+6.4 Summary Matrix: Metrics x Treatments x Clinical Endpoints (~2 pages)
+
+Tabular summary of evidence strength by metric, treatment class, and endpoint
+Chapter 7. Evidence Quality and Gaps (~4 pages)
+7.1 Overall Methodological Quality of the Evidence (~2 pages)
+
+7.1.1 Study design landscape: predominance of retrospective single-centre studies
+7.1.2 Heterogeneity in metric definitions, thresholds, and follow-up duration
+Critical Appraisal: Selection bias and reporting bias across the evidence base
+7.2 Standardisation and Implementation Barriers (~2 pages)
+
+7.2.1 E-PSMA and PROMISE standardisation: current status and limitations
+7.2.2 Software dependency and multicentre reproducibility
+Critical Appraisal: Practical barriers to routine clinical adoption
+Chapter 8. Discussion and Concrete Proposals (~11 pages)
+8.1 Synthesis of Main Findings (~3 pages)
+
+8.1.1 RQ1-RQ4: answers organised by research question
+8.1.2 RQ5: overall evidence quality and clinical translation barriers
+8.2 Clinical Implementation and Harmonisation (~3 pages)
+
+8.2.1 When does PSMA PET add value beyond PSA and RECIST?
+8.2.2 Proposed monitoring pathway by treatment class
+8.2.3 Algorithm flowchart (figure)
+8.3 Proposed Prospective Trial Design (~3 pages)
+
+8.3.1 Target population, imaging schedule, and primary endpoint
+8.3.2 Candidate PSMA metrics and cut-offs with justification
+8.3.3 Regulatory feasibility considerations
+8.4 Strengths and Limitations of This Review (~2 pages)
+
+Chapter 9. Conclusions (~4 pages)
+9.1 Main Conclusions Linked to Research Objectives
+
+Explicit answer to each of RQ1-RQ5
+9.2 Overall Role of PSMA PET: Summary Statement
+
+9.3 Priorities for Further Investigation
+
+9.3.1 Prospective validation of PSMA-based response criteria
+9.3.2 Studies in underexplored settings: BCR and mHSPC
+9.3.3 Standardisation initiatives and AI integration
+9.4 Final Remarks on Clinical Translation
+
+Appendices (~3 pages)
+Appendix A: PRISMA-Informed Flow Diagram
+Appendix B: Full Database Search Strings
+Appendix C: Data Extraction Template
+Appendix D: Summary Table of Included Studies
